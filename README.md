@@ -4,6 +4,8 @@ API em **Spring Boot** que consome pedidos via **RabbitMQ**, persiste em **Mongo
 
 ## Arquitetura
 
+![Arquitetura e fluxo do btg-teste](docs/architecture.svg)
+
 O fluxo completo, da mensagem publicada até a consulta pela API:
 
 1. **Mensageria** — um produtor externo publica uma mensagem JSON na fila `ORDER_CREATED` do RabbitMQ, declarada em [RabbitMqConfig.java](src/main/java/carlos/oliveira/btg_teste/config/RabbitMqConfig.java).
